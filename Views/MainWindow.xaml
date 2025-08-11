@@ -1,0 +1,58 @@
+﻿<Window x:Class="TestDynamicMapping.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TestDynamicMapping"
+        xmlns:vm="clr-namespace:TestDynamicMapping.ViewModels"
+        mc:Ignorable="d"
+        Title="Dynamic Mapper" Height="450" Width="800">
+   
+   
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition />
+                <RowDefinition />
+               
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+
+
+        <TextBlock Text="Destination Mehods"  
+                   FontWeight="Bold" FontSize="20" HorizontalAlignment="Center" />
+        <TextBlock Text="Destination Mehods"  Grid.Column="1"
+                   FontWeight="Bold" FontSize="20" HorizontalAlignment="Center" />
+
+
+        <TextBlock Text="{Binding DestionantionMetod.DisplayName}" Grid.Row="1" FontWeight="DemiBold" />
+        <ComboBox ItemsSource="{Binding SourceMethods}" DisplayMemberPath="DisplayName"
+                       SelectedValue="{Binding SelectedSourceMethod}" 
+                       Height="30"  Grid.Row="1"  Grid.Column="1" VerticalAlignment="Top"/> 
+
+        <!--<TextBlock Grid.Row="0" Grid.Column="0" Text="Méthodes Source (API)" FontWeight="Bold" Margin="0,0,0,5"/>
+            <ListBox Grid.Row="1" Grid.Column="0" ItemsSource="{Binding SourceMethods}"
+                 SelectedItem="{Binding SelectedSourceMethod}"
+                 DisplayMemberPath="DisplayName"
+                 Height="200" Margin="0,0,10,0"/>
+
+            <StackPanel Grid.Row="1" Grid.Column="1" VerticalAlignment="Center" Margin="10,0">
+                <Button Content="Charger Méthodes" Command="{Binding LoadSourceMethodsCommand}" Padding="10" Margin="0,0,0,10"/>
+                <Button Content="Mapper et Invoquer" Command="{Binding MapAndInvokeMethodCommand}" Padding="10"/>
+            </StackPanel>
+
+            <TextBlock Grid.Row="0" Grid.Column="2" Text="Console de Résultat" FontWeight="Bold" Margin="0,0,0,5"/>
+            <ScrollViewer Grid.Row="1" Grid.Column="2" Grid.RowSpan="2" VerticalScrollBarVisibility="Auto" Margin="10,0,0,0">
+                <TextBlock Text="{Binding ConsoleOutput}" TextWrapping="Wrap" FontFamily="Consolas"/>
+            </ScrollViewer>
+
+            <StatusBar Grid.Row="3" Grid.ColumnSpan="3" Margin="0,10,0,0">
+                <StatusBarItem>
+                    <TextBlock Text="Prêt."/>
+                </StatusBarItem>
+            </StatusBar>-->
+        </Grid>
+</Window>

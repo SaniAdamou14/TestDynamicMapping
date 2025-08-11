@@ -1,0 +1,47 @@
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.exe
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.deps.json
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.runtimeconfig.json
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.dll
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.pdb
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.csproj.AssemblyReference.cache
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping_MarkupCompile.cache
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping_MarkupCompile.lref
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.g.resources
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.AssemblyInfo.cs
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDyna.0F57AD78.Up2Date
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.dll
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\refint\TestDynamicMapping.dll
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.pdb
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.genruntimeconfig.cache
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\ref\TestDynamicMapping.dll
+C:\Users\pc\source\repos\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.exe
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.deps.json
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.runtimeconfig.json
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.dll
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\TestDynamicMapping.pdb
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.csproj.AssemblyReference.cache
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\Views\MainWindow.g.cs
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping_MarkupCompile.cache
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping_MarkupCompile.lref
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\Views\MainWindow.baml
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.g.resources
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.AssemblyInfoInputs.cache
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.AssemblyInfo.cs
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.csproj.CoreCompileInputs.cache
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDyna.0F57AD78.Up2Date
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.dll
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\refint\TestDynamicMapping.dll
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.pdb
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\TestDynamicMapping.genruntimeconfig.cache
+C:\Users\NB03\Downloads\TestDynamicMapping (1)\TestDynamicMapping\TestDynamicMapping\obj\Debug\net8.0-windows\ref\TestDynamicMapping.dll
